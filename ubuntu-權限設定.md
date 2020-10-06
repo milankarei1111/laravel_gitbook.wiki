@@ -10,3 +10,4 @@
 *  chmod -R 775 bootstrap/cache
 
 * 刪除資料夾 `rm -f <dir>`
+* 查詢關鍵字 `php -i | grep "php-fpm"`
