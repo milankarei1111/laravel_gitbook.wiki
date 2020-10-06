@@ -1,4 +1,9 @@
 
+1. git設定
+  *  `git config --list` 查詢設定
+  *  `git config --global user.name "USERNAME"` 使用者姓名
+  *  `git config --global user.email 123@gmail.com` 使用者帳號
+2.
 *   git pull origin <branch>
 *   git branch -a
 *   git checkout -b <new-branch-name>  (遠端拉分支至本端)
