@@ -1,0 +1,1 @@
+[如何修改virtualBox下Ubuntu的虛擬記憶體](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-18-04)
