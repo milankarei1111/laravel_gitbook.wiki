@@ -11,3 +11,5 @@
   *  git checkout -t <remote_branch> (如此便會自動建立一個與遠端同名的local branch，並以此local branch追蹤remote branch)
   *  git push origin <branch>
   *  sudo git remote update origin --prune 更新遠端分支清單 並刪除過時branch(--prune)
+  *  git clean -d -n (查看Untracked files檔案 位於changes區)
+  *  git clean -d -f (刪除Untracked files檔案 位於changes區)
